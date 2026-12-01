@@ -1,0 +1,77 @@
+{
+  "id": "eshram",
+  "version": "1.0.0",
+  "name": "e-Shram registration",
+  "level": "central",
+  "status": "conflicting",
+  "source_url": "https://eshram.gov.in/faqs",
+  "last_verified": "2026-11-30",
+  "official_url": "https://register.eshram.gov.in/#/user/self",
+  "plain_summary": {
+    "en": "A national register of unorganised workers. Registration does not guarantee a benefit.",
+    "kn": "ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕರ ರಾಷ್ಟ್ರೀಯ ನೋಂದಣಿ. ನೋಂದಣಿಯಿಂದ ಸೌಲಭ್ಯ ಖಚಿತವಾಗುವುದಿಲ್ಲ.",
+    "hi": "असंगठित श्रमिकों का राष्ट्रीय पंजीकरण। पंजीकरण से लाभ की गारंटी नहीं है।"
+  },
+  "needs_native_review": true,
+  "eligibility_rules": [
+    {
+      "field": "age",
+      "operator": "gte",
+      "value": 16,
+      "description": "Minimum age: 16 years."
+    },
+    {
+      "field": "age",
+      "operator": "lte",
+      "value": 59,
+      "status": "conflicting",
+      "description": "FAQ says 16–59; a newer PIB release says 16+. Upper age needs official confirmation."
+    },
+    {
+      "field": "unorganised_worker",
+      "operator": "eq",
+      "value": true,
+      "description": "You should work in the unorganised sector."
+    },
+    {
+      "field": "epfo_member",
+      "operator": "eq",
+      "value": false,
+      "description": "The FAQ excludes EPFO members."
+    },
+    {
+      "field": "esic_member",
+      "operator": "eq",
+      "value": false,
+      "description": "The FAQ excludes ESIC members."
+    },
+    {
+      "field": "income_tax_payer",
+      "operator": "eq",
+      "value": false,
+      "description": "The FAQ excludes income-tax payers; there is no income threshold."
+    }
+  ],
+  "required_documents": [
+    "Aadhaar number (enter only on the official channel)",
+    "Aadhaar-linked mobile for self-registration; otherwise ask a CSC/SSK"
+  ],
+  "benefits": [
+    "A worker record to help deliver social security; no guaranteed cash benefit."
+  ],
+  "apply_steps": [
+    "Check the current rules on e-Shram.",
+    "Keep the required details ready.",
+    "Review all your details in this guide.",
+    "Open the official portal or visit a CSC; registration is free.",
+    "Complete identity verification and submission yourself on the official channel."
+  ],
+  "conflicts": [
+    {
+      "field": "age",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303053",
+      "last_verified": "2026-11-30",
+      "note": "Newer release says workers aged16 and above."
+    }
+  ]
+}

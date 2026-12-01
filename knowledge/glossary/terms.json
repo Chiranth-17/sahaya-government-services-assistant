@@ -1,0 +1,1432 @@
+[
+  {
+    "id": "emi",
+    "term": {
+      "en": "EMI",
+      "kn": "ಇಎಂಐ",
+      "hi": "ईएमआई"
+    },
+    "definition": {
+      "en": "A monthly loan payment containing principal and interest.",
+      "kn": "ಅಸಲು ಮತ್ತು ಬಡ್ಡಿ ಸೇರಿರುವ ಮಾಸಿಕ ಸಾಲದ ಕಂತು.",
+      "hi": "मूलधन और ब्याज सहित मासिक ऋण किस्त।"
+    },
+    "example": {
+      "en": "At zero interest, ₹12,000 repaid over12 months is ₹1,000 a month, before fees.",
+      "kn": "ಬಡ್ಡಿ ಶೂನ್ಯವಾದರೆ ₹12,000 ಅನ್ನು12 ತಿಂಗಳಲ್ಲಿ ತೀರಿಸಲು ತಿಂಗಳಿಗೆ ₹1,000, ಶುಲ್ಕ ಹೊರತುಪಡಿಸಿ.",
+      "hi": "शून्य ब्याज पर ₹12,000 को12 महीनों में चुकाने पर हर महीने ₹1,000, शुल्क अलग।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "principal",
+    "term": {
+      "en": "Principal",
+      "kn": "ಅಸಲು",
+      "hi": "मूलधन"
+    },
+    "definition": {
+      "en": "The amount you borrow before interest and fees.",
+      "kn": "ಬಡ್ಡಿ ಮತ್ತು ಶುಲ್ಕಕ್ಕಿಂತ ಮುಂಚಿನ ಸಾಲದ ಮೊತ್ತ.",
+      "hi": "ब्याज और शुल्क से पहले उधार ली गई राशि।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Principal' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಅಸಲು' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'मूलधन' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "interest",
+    "term": {
+      "en": "Interest",
+      "kn": "ಬಡ್ಡಿ",
+      "hi": "ब्याज"
+    },
+    "definition": {
+      "en": "The amount charged for borrowing money.",
+      "kn": "ಹಣವನ್ನು ಸಾಲವಾಗಿ ಪಡೆಯಲು ವಿಧಿಸುವ ಮೊತ್ತ.",
+      "hi": "पैसा उधार लेने के लिए लिया जाने वाला मूल्य।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Interest' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಬಡ್ಡಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'ब्याज' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "interest_rate",
+    "term": {
+      "en": "Interest rate",
+      "kn": "ಬಡ್ಡಿ ದರ",
+      "hi": "ब्याज दर"
+    },
+    "definition": {
+      "en": "The percentage used to calculate interest.",
+      "kn": "ಬಡ್ಡಿಯನ್ನು ಲೆಕ್ಕಿಸಲು ಬಳಸುವ ಶೇಕಡಾವಾರು.",
+      "hi": "ब्याज की गणना में उपयोग होने वाला प्रतिशत।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Interest rate' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಬಡ್ಡಿ ದರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'ब्याज दर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "tenure",
+    "term": {
+      "en": "Tenure",
+      "kn": "ಅವಧಿ",
+      "hi": "अवधि"
+    },
+    "definition": {
+      "en": "The time allowed to repay a loan.",
+      "kn": "ಸಾಲ ತೀರಿಸಲು ಇರುವ ಕಾಲಾವಧಿ.",
+      "hi": "ऋण चुकाने के लिए दी गई समयावधि।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Tenure' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಅವಧಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'अवधि' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "processing_fee",
+    "term": {
+      "en": "Processing fee",
+      "kn": "ಪ್ರಕ್ರಿಯಾ ಶುಲ್ಕ",
+      "hi": "प्रसंस्करण शुल्क"
+    },
+    "definition": {
+      "en": "A lender's charge for arranging a loan.",
+      "kn": "ಸಾಲದ ಪ್ರಕ್ರಿಯೆಗೆ ಸಾಲದಾತ ವಿಧಿಸುವ ಶುಲ್ಕ.",
+      "hi": "ऋण की प्रक्रिया के लिए ऋणदाता का शुल्क।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Processing fee' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಪ್ರಕ್ರಿಯಾ ಶುಲ್ಕ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'प्रसंस्करण शुल्क' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "prepayment",
+    "term": {
+      "en": "Prepayment",
+      "kn": "ಮುಂಚಿತ ಮರುಪಾವತಿ",
+      "hi": "पूर्व भुगतान"
+    },
+    "definition": {
+      "en": "Paying back a loan before the scheduled date.",
+      "kn": "ನಿಗದಿತ ದಿನಕ್ಕಿಂತ ಮೊದಲು ಸಾಲ ತೀರಿಸುವುದು.",
+      "hi": "तय तारीख से पहले ऋण चुकाना।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Prepayment' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಮುಂಚಿತ ಮರುಪಾವತಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'पूर्व भुगतान' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "prepayment_charge",
+    "term": {
+      "en": "Prepayment charge",
+      "kn": "ಮುಂಚಿತ ಪಾವತಿ ಶುಲ್ಕ",
+      "hi": "पूर्व भुगतान शुल्क"
+    },
+    "definition": {
+      "en": "A possible fee for early repayment; check the agreement.",
+      "kn": "ಬೇಗ ಸಾಲ ತೀರಿಸಿದರೆ ಇರಬಹುದಾದ ಶುಲ್ಕ; ಒಪ್ಪಂದ ನೋಡಿ.",
+      "hi": "जल्दी ऋण चुकाने का संभावित शुल्क; समझौता देखें।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Prepayment charge' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಮುಂಚಿತ ಪಾವತಿ ಶುಲ್ಕ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'पूर्व भुगतान शुल्क' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "apr",
+    "term": {
+      "en": "APR",
+      "kn": "ವಾರ್ಷಿಕ ಒಟ್ಟು ದರ",
+      "hi": "वार्षिक प्रतिशत दर"
+    },
+    "definition": {
+      "en": "Annual cost of credit including interest and associated charges.",
+      "kn": "ಬಡ್ಡಿ ಮತ್ತು ಸಂಬಂಧಿತ ಶುಲ್ಕ ಸೇರಿರುವ ಸಾಲದ ವಾರ್ಷಿಕ ವೆಚ್ಚ.",
+      "hi": "ब्याज और संबंधित शुल्क सहित ऋण की वार्षिक लागत।"
+    },
+    "example": {
+      "en": "Before you continue, find 'APR' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ವಾರ್ಷಿಕ ಒಟ್ಟು ದರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'वार्षिक प्रतिशत दर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "kfs",
+    "term": {
+      "en": "Key Facts Statement",
+      "kn": "ಮುಖ್ಯ ಸಂಗತಿಗಳ ಹೇಳಿಕೆ",
+      "hi": "मुख्य तथ्य विवरण"
+    },
+    "definition": {
+      "en": "A summary of key loan terms and costs from the lender.",
+      "kn": "ಸಾಲದ ಮುಖ್ಯ ಷರತ್ತುಗಳು ಮತ್ತು ವೆಚ್ಚಗಳ ಸಾರಾಂಶ.",
+      "hi": "ऋणदाता द्वारा ऋण की मुख्य शर्तों और लागत का सारांश।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Key Facts Statement' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಮುಖ್ಯ ಸಂಗತಿಗಳ ಹೇಳಿಕೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'मुख्य तथ्य विवरण' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "amortization",
+    "term": {
+      "en": "Amortization",
+      "kn": "ಕಂತುಗಳಲ್ಲಿ ಸಾಲ ತೀರಿಕೆ",
+      "hi": "किस्तों में ऋण चुकौती"
+    },
+    "definition": {
+      "en": "A schedule showing how each payment reduces a loan.",
+      "kn": "ಪ್ರತಿ ಕಂತು ಸಾಲವನ್ನು ಹೇಗೆ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ ಎಂಬ ಪಟ್ಟಿ.",
+      "hi": "हर भुगतान से ऋण कैसे घटता है इसकी तालिका।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Amortization' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಕಂತುಗಳಲ್ಲಿ ಸಾಲ ತೀರಿಕೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'किस्तों में ऋण चुकौती' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "fixed_rate",
+    "term": {
+      "en": "Fixed rate",
+      "kn": "ಸ್ಥಿರ ದರ",
+      "hi": "स्थिर दर"
+    },
+    "definition": {
+      "en": "An interest rate that stays the same for the agreed period.",
+      "kn": "ಒಪ್ಪಿದ ಅವಧಿಯಲ್ಲಿ ಬದಲಾಗದ ಬಡ್ಡಿ ದರ.",
+      "hi": "तय अवधि में नहीं बदलने वाली ब्याज दर।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Fixed rate' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಸ್ಥಿರ ದರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'स्थिर दर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "floating_rate",
+    "term": {
+      "en": "Floating rate",
+      "kn": "ಬದಲಾಗುವ ದರ",
+      "hi": "परिवर्ती दर"
+    },
+    "definition": {
+      "en": "An interest rate that may change with its benchmark.",
+      "kn": "ಉಲ್ಲೇಖ ದರದಂತೆ ಬದಲಾಗಬಹುದಾದ ಬಡ್ಡಿ ದರ.",
+      "hi": "मानक दर के साथ बदल सकने वाली ब्याज दर।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Floating rate' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಬದಲಾಗುವ ದರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'परिवर्ती दर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "collateral",
+    "term": {
+      "en": "Collateral",
+      "kn": "ಭದ್ರತಾ ಆಸ್ತಿ",
+      "hi": "गिरवी संपत्ति"
+    },
+    "definition": {
+      "en": "An asset pledged as security for a loan.",
+      "kn": "ಸಾಲಕ್ಕೆ ಭದ್ರತೆಯಾಗಿ ಇಡುವ ಆಸ್ತಿ.",
+      "hi": "ऋण की सुरक्षा के लिए रखी गई संपत्ति।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Collateral' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಭದ್ರತಾ ಆಸ್ತಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'गिरवी संपत्ति' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "guarantor",
+    "term": {
+      "en": "Guarantor",
+      "kn": "ಜಾಮೀನುದಾರ",
+      "hi": "गारंटर"
+    },
+    "definition": {
+      "en": "A person who agrees to repay if the borrower cannot.",
+      "kn": "ಸಾಲಗಾರನಿಂದ ಸಾಧ್ಯವಾಗದರೆ ತೀರಿಸಲು ಒಪ್ಪುವ ವ್ಯಕ್ತಿ.",
+      "hi": "उधारकर्ता के न चुका पाने पर चुकाने को सहमत व्यक्ति।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Guarantor' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಜಾಮೀನುದಾರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'गारंटर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "default",
+    "term": {
+      "en": "Default",
+      "kn": "ಪಾವತಿ ತಪ್ಪು",
+      "hi": "भुगतान में चूक"
+    },
+    "definition": {
+      "en": "Failure to make a payment required by an agreement.",
+      "kn": "ಒಪ್ಪಂದದಂತೆ ಪಾವತಿ ಮಾಡದಿರುವುದು.",
+      "hi": "समझौते के अनुसार भुगतान न करना।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Default' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಪಾವತಿ ತಪ್ಪು' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'भुगतान में चूक' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "late_fee",
+    "term": {
+      "en": "Late fee",
+      "kn": "ತಡ ಶುಲ್ಕ",
+      "hi": "विलंब शुल्क"
+    },
+    "definition": {
+      "en": "A charge that may apply when payment is late.",
+      "kn": "ಪಾವತಿ ತಡವಾದಾಗ ಇರಬಹುದಾದ ಶುಲ್ಕ.",
+      "hi": "देर से भुगतान पर लग सकने वाला शुल्क।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Late fee' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ತಡ ಶುಲ್ಕ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'विलंब शुल्क' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "disbursement",
+    "term": {
+      "en": "Disbursement",
+      "kn": "ಸಾಲ ವಿತರಣೆ",
+      "hi": "ऋण वितरण"
+    },
+    "definition": {
+      "en": "When the lender releases loan money.",
+      "kn": "ಸಾಲದಾತ ಸಾಲದ ಹಣ ಬಿಡುಗಡೆ ಮಾಡುವುದು.",
+      "hi": "ऋणदाता द्वारा ऋण की राशि देना।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Disbursement' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಸಾಲ ವಿತರಣೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'ऋण वितरण' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "credit_score",
+    "term": {
+      "en": "Credit score",
+      "kn": "ಸಾಲದ ಅಂಕ",
+      "hi": "क्रेडिट स्कोर"
+    },
+    "definition": {
+      "en": "A number summarising parts of your borrowing history.",
+      "kn": "ನಿಮ್ಮ ಸಾಲದ ಇತಿಹಾಸದ ಭಾಗಗಳನ್ನು ಸೂಚಿಸುವ ಅಂಕ.",
+      "hi": "आपके उधार के इतिहास के हिस्सों को दर्शाने वाला अंक।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Credit score' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಸಾಲದ ಅಂಕ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'क्रेडिट स्कोर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "repayment",
+    "term": {
+      "en": "Repayment",
+      "kn": "ಮರುಪಾವತಿ",
+      "hi": "पुनर्भुगतान"
+    },
+    "definition": {
+      "en": "Paying back money you borrowed.",
+      "kn": "ಪಡೆದ ಸಾಲದ ಹಣವನ್ನು ಮರಳಿ ಕೊಡುವುದು.",
+      "hi": "उधार लिया पैसा वापस चुकाना।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Repayment' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಮರುಪಾವತಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'पुनर्भुगतान' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "outstanding_balance",
+    "term": {
+      "en": "Outstanding balance",
+      "kn": "ಬಾಕಿ ಮೊತ್ತ",
+      "hi": "बकाया राशि"
+    },
+    "definition": {
+      "en": "The part of a loan still to be repaid.",
+      "kn": "ಇನ್ನೂ ತೀರಿಸಬೇಕಾದ ಸಾಲದ ಭಾಗ.",
+      "hi": "ऋण का वह हिस्सा जो अभी चुकाना है।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Outstanding balance' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಬಾಕಿ ಮೊತ್ತ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'बकाया राशि' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "total_payable",
+    "term": {
+      "en": "Total payable",
+      "kn": "ಒಟ್ಟು ಪಾವತಿ",
+      "hi": "कुल भुगतान"
+    },
+    "definition": {
+      "en": "All loan repayments added together; check if fees are separate.",
+      "kn": "ಎಲ್ಲ ಸಾಲದ ಕಂತುಗಳ ಮೊತ್ತ; ಶುಲ್ಕ ಪ್ರತ್ಯೇಕವೇ ನೋಡಿ.",
+      "hi": "सभी ऋण भुगतानों का जोड़; देखें शुल्क अलग है या नहीं।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Total payable' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಒಟ್ಟು ಪಾವತಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कुल भुगतान' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "reducing_balance",
+    "term": {
+      "en": "Reducing balance",
+      "kn": "ಕಡಿಮೆಯಾಗುವ ಬಾಕಿ",
+      "hi": "घटता शेष"
+    },
+    "definition": {
+      "en": "Interest calculated on the remaining principal.",
+      "kn": "ಉಳಿದ ಅಸಲಿನ ಮೇಲೆ ಲೆಕ್ಕಿಸುವ ಬಡ್ಡಿ.",
+      "hi": "बाकी मूलधन पर गणना किया गया ब्याज।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Reducing balance' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಕಡಿಮೆಯಾಗುವ ಬಾಕಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'घटता शेष' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "income",
+    "term": {
+      "en": "Income",
+      "kn": "ಆದಾಯ",
+      "hi": "आय"
+    },
+    "definition": {
+      "en": "Money earned or received; tax treatment depends on its type.",
+      "kn": "ಗಳಿಸಿದ ಅಥವಾ ಪಡೆದ ಹಣ; ತೆರಿಗೆ ಅದರ ವಿಧವನ್ನು ಅವಲಂಬಿಸುತ್ತದೆ.",
+      "hi": "कमाया या प्राप्त पैसा; कर का व्यवहार उसके प्रकार पर निर्भर है।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Income' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಆದಾಯ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'आय' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "deduction",
+    "term": {
+      "en": "Deduction",
+      "kn": "ಕಡಿತ",
+      "hi": "कटौती"
+    },
+    "definition": {
+      "en": "An allowed reduction used when working out taxable income.",
+      "kn": "ತೆರಿಗೆಗೆ ಒಳಪಡುವ ಆದಾಯ ಲೆಕ್ಕಿಸುವಾಗ ಅನುಮತಿಸಿದ ಕಡಿತ.",
+      "hi": "कर योग्य आय की गणना में अनुमति वाली कमी।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Deduction' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಕಡಿತ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कटौती' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "regime",
+    "term": {
+      "en": "Tax regime",
+      "kn": "ತೆರಿಗೆ ಪದ್ಧತಿ",
+      "hi": "कर व्यवस्था"
+    },
+    "definition": {
+      "en": "A set of tax rules; check which year and conditions apply.",
+      "kn": "ತೆರಿಗೆ ನಿಯಮಗಳ ಪದ್ಧತಿ; ವರ್ಷ ಮತ್ತು ಷರತ್ತು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "कर नियमों की व्यवस्था; लागू वर्ष और शर्तें देखें।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Tax regime' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ತೆರಿಗೆ ಪದ್ಧತಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कर व्यवस्था' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "advance_tax",
+    "term": {
+      "en": "Advance tax",
+      "kn": "ಮುಂಗಡ ತೆರಿಗೆ",
+      "hi": "अग्रिम कर"
+    },
+    "definition": {
+      "en": "Tax paid during the year when the applicable rules require it.",
+      "kn": "ಅನ್ವಯಿಸುವ ನಿಯಮಗಳಂತೆ ವರ್ಷದಲ್ಲಿ ಮುಂಚಿತವಾಗಿ ಪಾವತಿಸುವ ತೆರಿಗೆ.",
+      "hi": "लागू नियमों के अनुसार वर्ष के दौरान दिया जाने वाला कर।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Advance tax' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಮುಂಗಡ ತೆರಿಗೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'अग्रिम कर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "return_filing",
+    "term": {
+      "en": "Return filing",
+      "kn": "ರಿಟರ್ನ್ ಸಲ್ಲಿಕೆ",
+      "hi": "रिटर्न दाखिल करना"
+    },
+    "definition": {
+      "en": "Reporting income and tax details to the tax department.",
+      "kn": "ಆದಾಯ ಮತ್ತು ತೆರಿಗೆ ವಿವರಗಳನ್ನು ತೆರಿಗೆ ಇಲಾಖೆಗೆ ಸಲ್ಲಿಸುವುದು.",
+      "hi": "आय और कर का विवरण कर विभाग को देना।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Return filing' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ರಿಟರ್ನ್ ಸಲ್ಲಿಕೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'रिटर्न दाखिल करना' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "refund",
+    "term": {
+      "en": "Refund",
+      "kn": "ತೆರಿಗೆ ಮರುಪಾವತಿ",
+      "hi": "रिफंड"
+    },
+    "definition": {
+      "en": "Money returned after excess tax paid is checked.",
+      "kn": "ಹೆಚ್ಚುವರಿ ಪಾವತಿಸಿದ ತೆರಿಗೆ ಪರಿಶೀಲನೆಯ ನಂತರ ಮರಳುವ ಹಣ.",
+      "hi": "अधिक जमा कर की जाँच के बाद वापस मिलने वाला पैसा।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Refund' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ತೆರಿಗೆ ಮರುಪಾವತಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'रिफंड' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "tds",
+    "term": {
+      "en": "TDS",
+      "kn": "ಮೂಲದಲ್ಲೇ ತೆರಿಗೆ ಕಡಿತ",
+      "hi": "स्रोत पर कर कटौती"
+    },
+    "definition": {
+      "en": "Tax deducted by a payer and deposited with the government.",
+      "kn": "ಪಾವತಿದಾರ ಕಡಿತ ಮಾಡಿ ಸರ್ಕಾರಕ್ಕೆ ಜಮಾ ಮಾಡುವ ತೆರಿಗೆ.",
+      "hi": "भुगतान करने वाले द्वारा काटकर सरकार को जमा किया गया कर।"
+    },
+    "example": {
+      "en": "Before you continue, find 'TDS' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಮೂಲದಲ್ಲೇ ತೆರಿಗೆ ಕಡಿತ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'स्रोत पर कर कटौती' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "pan",
+    "term": {
+      "en": "PAN",
+      "kn": "ಪ್ಯಾನ್",
+      "hi": "पैन"
+    },
+    "definition": {
+      "en": "A tax identifier; keep the full number private.",
+      "kn": "ತೆರಿಗೆ ಗುರುತಿನ ಸಂಖ್ಯೆ; ಪೂರ್ಣ ಸಂಖ್ಯೆಯನ್ನು ಖಾಸಗಿಯಾಗಿ ಇಡಿ.",
+      "hi": "कर पहचान संख्या; पूरी संख्या निजी रखें।"
+    },
+    "example": {
+      "en": "Before you continue, find 'PAN' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಪ್ಯಾನ್' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'पैन' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "financial_year",
+    "term": {
+      "en": "Financial year",
+      "kn": "ಹಣಕಾಸು ವರ್ಷ",
+      "hi": "वित्त वर्ष"
+    },
+    "definition": {
+      "en": "The period in which income is earned and recorded.",
+      "kn": "ಆದಾಯ ಗಳಿಸಿ ದಾಖಲಿಸುವ ಅವಧಿ.",
+      "hi": "वह अवधि जिसमें आय कमाई और दर्ज की जाती है।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Financial year' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಹಣಕಾಸು ವರ್ಷ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'वित्त वर्ष' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "assessment_year",
+    "term": {
+      "en": "Assessment year",
+      "kn": "ಮೌಲ್ಯಮಾಪನ ವರ್ಷ",
+      "hi": "निर्धारण वर्ष"
+    },
+    "definition": {
+      "en": "The year used to assess the preceding financial year's income.",
+      "kn": "ಹಿಂದಿನ ಹಣಕಾಸು ವರ್ಷದ ಆದಾಯ ಮೌಲ್ಯಮಾಪನದ ವರ್ಷ.",
+      "hi": "पिछले वित्त वर्ष की आय के आकलन का वर्ष।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Assessment year' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಮೌಲ್ಯಮಾಪನ ವರ್ಷ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'निर्धारण वर्ष' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "taxable_income",
+    "term": {
+      "en": "Taxable income",
+      "kn": "ತೆರಿಗೆಗೆ ಒಳಪಡುವ ಆದಾಯ",
+      "hi": "कर योग्य आय"
+    },
+    "definition": {
+      "en": "Income on which tax is worked out under applicable rules.",
+      "kn": "ಅನ್ವಯಿಸುವ ನಿಯಮಗಳಂತೆ ತೆರಿಗೆ ಲೆಕ್ಕಿಸುವ ಆದಾಯ.",
+      "hi": "लागू नियमों के अनुसार वह आय जिस पर कर की गणना होती है।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Taxable income' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ತೆರಿಗೆಗೆ ಒಳಪಡುವ ಆದಾಯ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कर योग्य आय' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "tax_slab",
+    "term": {
+      "en": "Tax slab",
+      "kn": "ತೆರಿಗೆ ಹಂತ",
+      "hi": "कर स्लैब"
+    },
+    "definition": {
+      "en": "An income band with a specified tax rate.",
+      "kn": "ನಿರ್ದಿಷ್ಟ ತೆರಿಗೆ ದರ ಇರುವ ಆದಾಯದ ಹಂತ.",
+      "hi": "तय कर दर वाली आय की सीमा।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Tax slab' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ತೆರಿಗೆ ಹಂತ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कर स्लैब' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "rebate",
+    "term": {
+      "en": "Rebate",
+      "kn": "ತೆರಿಗೆ ರಿಯಾಯಿತಿ",
+      "hi": "कर छूट"
+    },
+    "definition": {
+      "en": "A reduction in calculated tax when stated conditions are met.",
+      "kn": "ನಿಗದಿತ ಷರತ್ತು ಪೂರೈಸಿದರೆ ಲೆಕ್ಕಿಸಿದ ತೆರಿಗೆಯಲ್ಲಿ ಕಡಿತ.",
+      "hi": "तय शर्तें पूरी होने पर गणना किए कर में कमी।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Rebate' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ತೆರಿಗೆ ರಿಯಾಯಿತಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कर छूट' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "cess",
+    "term": {
+      "en": "Cess",
+      "kn": "ಉಪಕರ",
+      "hi": "उपकर"
+    },
+    "definition": {
+      "en": "An additional tax collected for a stated purpose.",
+      "kn": "ನಿರ್ದಿಷ್ಟ ಉದ್ದೇಶಕ್ಕಾಗಿ ಸಂಗ್ರಹಿಸುವ ಹೆಚ್ಚುವರಿ ತೆರಿಗೆ.",
+      "hi": "तय उद्देश्य के लिए लिया जाने वाला अतिरिक्त कर।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Cess' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಉಪಕರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'उपकर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "surcharge",
+    "term": {
+      "en": "Surcharge",
+      "kn": "ಅಧಿಭಾರ",
+      "hi": "अधिभार"
+    },
+    "definition": {
+      "en": "An additional charge on tax under applicable rules.",
+      "kn": "ಅನ್ವಯಿಸುವ ನಿಯಮಗಳಂತೆ ತೆರಿಗೆಯ ಮೇಲೆ ಹೆಚ್ಚುವರಿ ಮೊತ್ತ.",
+      "hi": "लागू नियमों के अनुसार कर पर अतिरिक्त शुल्क।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Surcharge' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಅಧಿಭಾರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'अधिभार' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "form16",
+    "term": {
+      "en": "Form 16",
+      "kn": "ಫಾರ್ಮ್ 16",
+      "hi": "फॉर्म 16"
+    },
+    "definition": {
+      "en": "An employer's certificate of salary tax deducted at source.",
+      "kn": "ವೇತನದಿಂದ ಕಡಿತ ಮಾಡಿದ ತೆರಿಗೆಯ ಉದ್ಯೋಗದಾತರ ಪ್ರಮಾಣಪತ್ರ.",
+      "hi": "वेतन से काटे गए कर का नियोक्ता द्वारा दिया प्रमाणपत्र।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Form 16' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಫಾರ್ಮ್ 16' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'फॉर्म 16' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "ais",
+    "term": {
+      "en": "AIS",
+      "kn": "ವಾರ್ಷಿಕ ಮಾಹಿತಿ ಹೇಳಿಕೆ",
+      "hi": "वार्षिक सूचना विवरण"
+    },
+    "definition": {
+      "en": "A tax portal statement of information reported about you.",
+      "kn": "ನಿಮ್ಮ ಬಗ್ಗೆ ವರದಿಯಾದ ಮಾಹಿತಿಯ ತೆರಿಗೆ ತಾಣದ ಹೇಳಿಕೆ.",
+      "hi": "कर पोर्टल पर आपके बारे में दी गई जानकारी का विवरण।"
+    },
+    "example": {
+      "en": "Before you continue, find 'AIS' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ವಾರ್ಷಿಕ ಮಾಹಿತಿ ಹೇಳಿಕೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'वार्षिक सूचना विवरण' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "form26as",
+    "term": {
+      "en": "Form 26AS",
+      "kn": "ಫಾರ್ಮ್ 26ಎಎಸ್",
+      "hi": "फॉर्म 26एएस"
+    },
+    "definition": {
+      "en": "A tax credit statement to help check recorded credits.",
+      "kn": "ದಾಖಲಾದ ತೆರಿಗೆ ಜಮೆ ಪರಿಶೀಲಿಸಲು ಇರುವ ಹೇಳಿಕೆ.",
+      "hi": "दर्ज कर क्रेडिट की जाँच में सहायता देने वाला विवरण।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Form 26AS' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಫಾರ್ಮ್ 26ಎಎಸ್' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'फॉर्म 26एएस' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "challan",
+    "term": {
+      "en": "Challan",
+      "kn": "ಚಲನ್",
+      "hi": "चालान"
+    },
+    "definition": {
+      "en": "A record used for a government payment.",
+      "kn": "ಸರ್ಕಾರಿ ಪಾವತಿಗಾಗಿ ಬಳಸುವ ದಾಖಲೆ.",
+      "hi": "सरकारी भुगतान के लिए उपयोग होने वाला रिकॉर्ड।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Challan' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಚಲನ್' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'चालान' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "deadline",
+    "term": {
+      "en": "Deadline",
+      "kn": "ಕೊನೆಯ ದಿನಾಂಕ",
+      "hi": "अंतिम तारीख"
+    },
+    "definition": {
+      "en": "The last date for a task; always check current notifications.",
+      "kn": "ಕೆಲಸ ಮುಗಿಸುವ ಕೊನೆಯ ದಿನಾಂಕ; ಪ್ರಸ್ತುತ ಪ್ರಕಟಣೆ ನೋಡಿ.",
+      "hi": "काम पूरा करने की आखिरी तारीख; वर्तमान सूचना जाँचें।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Deadline' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಕೊನೆಯ ದಿನಾಂಕ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'अंतिम तारीख' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "welfare_scheme",
+    "term": {
+      "en": "Welfare scheme",
+      "kn": "ಕಲ್ಯಾಣ ಯೋಜನೆ",
+      "hi": "कल्याण योजना"
+    },
+    "definition": {
+      "en": "A public support programme with its own rules.",
+      "kn": "ತನ್ನದೇ ನಿಯಮಗಳಿರುವ ಸಾರ್ವಜನಿಕ ಬೆಂಬಲ ಕಾರ್ಯಕ್ರಮ.",
+      "hi": "अपने नियमों वाला सार्वजनिक सहायता कार्यक्रम।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Welfare scheme' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಕಲ್ಯಾಣ ಯೋಜನೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कल्याण योजना' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "eligibility",
+    "term": {
+      "en": "Eligibility",
+      "kn": "ಅರ್ಹತೆ",
+      "hi": "पात्रता"
+    },
+    "definition": {
+      "en": "Conditions a person may need to meet; only the authority decides.",
+      "kn": "ಪೂರೈಸಬೇಕಾಗಿರುವ ಷರತ್ತುಗಳು; ಅಧಿಕೃತ ಸಂಸ್ಥೆಯೇ ನಿರ್ಧರಿಸುತ್ತದೆ.",
+      "hi": "पूरी करने योग्य शर्तें; निर्णय केवल संबंधित प्राधिकरण करता है।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Eligibility' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಅರ್ಹತೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'पात्रता' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "beneficiary",
+    "term": {
+      "en": "Beneficiary",
+      "kn": "ಫಲಾನುಭವಿ",
+      "hi": "लाभार्थी"
+    },
+    "definition": {
+      "en": "A person receiving a benefit under a programme.",
+      "kn": "ಯೋಜನೆಯಡಿ ಸೌಲಭ್ಯ ಪಡೆಯುವ ವ್ಯಕ್ತಿ.",
+      "hi": "किसी योजना के अंतर्गत लाभ पाने वाला व्यक्ति।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Beneficiary' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಫಲಾನುಭವಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'लाभार्थी' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "unorganised_worker",
+    "term": {
+      "en": "Unorganised worker",
+      "kn": "ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕ",
+      "hi": "असंगठित श्रमिक"
+    },
+    "definition": {
+      "en": "A worker in the unorganised sector; check the scheme's definition.",
+      "kn": "ಅಸಂಘಟಿತ ವಲಯದ ಕಾರ್ಮಿಕ; ಯೋಜನೆಯ ವ್ಯಾಖ್ಯಾನ ನೋಡಿ.",
+      "hi": "असंगठित क्षेत्र का श्रमिक; योजना की परिभाषा देखें।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Unorganised worker' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'असंगठित श्रमिक' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "eshram",
+    "term": {
+      "en": "e-Shram",
+      "kn": "ಇ-ಶ್ರಮ್",
+      "hi": "ई-श्रम"
+    },
+    "definition": {
+      "en": "A national register of unorganised workers, not a benefit guarantee.",
+      "kn": "ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕರ ರಾಷ್ಟ್ರೀಯ ನೋಂದಣಿ; ಸೌಲಭ್ಯದ ಭರವಸೆ ಅಲ್ಲ.",
+      "hi": "असंगठित श्रमिकों का राष्ट्रीय पंजीकरण, लाभ की गारंटी नहीं।"
+    },
+    "example": {
+      "en": "Before you continue, find 'e-Shram' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಇ-ಶ್ರಮ್' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'ई-श्रम' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "uan",
+    "term": {
+      "en": "UAN",
+      "kn": "ಸಾರ್ವತ್ರಿಕ ಖಾತೆ ಸಂಖ್ಯೆ",
+      "hi": "सार्वभौमिक खाता संख्या"
+    },
+    "definition": {
+      "en": "The unique worker number assigned after e-Shram registration.",
+      "kn": "ಇ-ಶ್ರಮ್ ನೋಂದಣಿಯ ನಂತರ ನೀಡುವ ವಿಶಿಷ್ಟ ಕಾರ್ಮಿಕ ಸಂಖ್ಯೆ.",
+      "hi": "ई-श्रम पंजीकरण के बाद मिलने वाली विशिष्ट श्रमिक संख्या।"
+    },
+    "example": {
+      "en": "Before you continue, find 'UAN' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಸಾರ್ವತ್ರಿಕ ಖಾತೆ ಸಂಖ್ಯೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'सार्वभौमिक खाता संख्या' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "aadhaar",
+    "term": {
+      "en": "Aadhaar",
+      "kn": "ಆಧಾರ್",
+      "hi": "आधार"
+    },
+    "definition": {
+      "en": "An identity number; provide it only through a trusted official channel.",
+      "kn": "ಗುರುತಿನ ಸಂಖ್ಯೆ; ವಿಶ್ವಾಸಾರ್ಹ ಅಧಿಕೃತ ಮಾರ್ಗದಲ್ಲೇ ನೀಡಿ.",
+      "hi": "पहचान संख्या; इसे केवल भरोसेमंद आधिकारिक माध्यम पर दें।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Aadhaar' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಆಧಾರ್' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'आधार' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "otp",
+    "term": {
+      "en": "OTP",
+      "kn": "ಒಮ್ಮೆ ಬಳಸುವ ಗುಪ್ತಸಂಖ್ಯೆ",
+      "hi": "एक बार का पासवर्ड"
+    },
+    "definition": {
+      "en": "A one-time code; never tell it to someone helping you.",
+      "kn": "ಒಮ್ಮೆ ಬಳಸುವ ಗುಪ್ತಸಂಖ್ಯೆ; ಸಹಾಯಕರಿಗೂ ಹೇಳಬೇಡಿ.",
+      "hi": "एक बार का कोड; मदद करने वाले को भी कभी न बताएँ।"
+    },
+    "example": {
+      "en": "Before you continue, find 'OTP' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಒಮ್ಮೆ ಬಳಸುವ ಗುಪ್ತಸಂಖ್ಯೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'एक बार का पासवर्ड' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "kyc",
+    "term": {
+      "en": "KYC",
+      "kn": "ಗ್ರಾಹಕರ ಗುರುತು ಪರಿಶೀಲನೆ",
+      "hi": "ग्राहक की पहचान की जाँच"
+    },
+    "definition": {
+      "en": "A process for checking identity.",
+      "kn": "ಗುರುತನ್ನು ಪರಿಶೀಲಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+      "hi": "पहचान की जाँच करने की प्रक्रिया।"
+    },
+    "example": {
+      "en": "Before you continue, find 'KYC' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಗ್ರಾಹಕರ ಗುರುತು ಪರಿಶೀಲನೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'ग्राहक की पहचान की जाँच' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "csc",
+    "term": {
+      "en": "Common Service Centre",
+      "kn": "ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರ",
+      "hi": "सामान्य सेवा केंद्र"
+    },
+    "definition": {
+      "en": "A centre that can help with official digital services.",
+      "kn": "ಅಧಿಕೃತ ಡಿಜಿಟಲ್ ಸೇವೆಗಳಲ್ಲಿ ಸಹಾಯ ಮಾಡುವ ಕೇಂದ್ರ.",
+      "hi": "आधिकारिक डिजिटल सेवाओं में सहायता करने वाला केंद्र।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Common Service Centre' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'सामान्य सेवा केंद्र' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "epfo",
+    "term": {
+      "en": "EPFO",
+      "kn": "ನೌಕರರ ಭವಿಷ್ಯ ನಿಧಿ ಸಂಸ್ಥೆ",
+      "hi": "कर्मचारी भविष्य निधि संगठन"
+    },
+    "definition": {
+      "en": "An organisation administering covered workers' provident funds.",
+      "kn": "ಒಳಪಡುವ ಕಾರ್ಮಿಕರ ಭವಿಷ್ಯ ನಿಧಿ ನಿರ್ವಹಿಸುವ ಸಂಸ್ಥೆ.",
+      "hi": "संबंधित कर्मचारियों की भविष्य निधि का प्रबंधन करने वाला संगठन।"
+    },
+    "example": {
+      "en": "Before you continue, find 'EPFO' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ನೌಕರರ ಭವಿಷ್ಯ ನಿಧಿ ಸಂಸ್ಥೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कर्मचारी भविष्य निधि संगठन' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "esic",
+    "term": {
+      "en": "ESIC",
+      "kn": "ನೌಕರರ ರಾಜ್ಯ ವಿಮಾ ನಿಗಮ",
+      "hi": "कर्मचारी राज्य बीमा निगम"
+    },
+    "definition": {
+      "en": "An organisation administering employees' state insurance.",
+      "kn": "ನೌಕರರ ರಾಜ್ಯ ವಿಮೆಯನ್ನು ನಿರ್ವಹಿಸುವ ಸಂಸ್ಥೆ.",
+      "hi": "कर्मचारी राज्य बीमा का प्रबंधन करने वाला संगठन।"
+    },
+    "example": {
+      "en": "Before you continue, find 'ESIC' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ನೌಕರರ ರಾಜ್ಯ ವಿಮಾ ನಿಗಮ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'कर्मचारी राज्य बीमा निगम' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "income_certificate",
+    "term": {
+      "en": "Income certificate",
+      "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+      "hi": "आय प्रमाणपत्र"
+    },
+    "definition": {
+      "en": "A document recording income, issued by a relevant authority.",
+      "kn": "ಸಂಬಂಧಿತ ಅಧಿಕಾರಿಯು ನೀಡುವ ಆದಾಯ ದಾಖಲಿಸುವ ಪತ್ರ.",
+      "hi": "संबंधित प्राधिकारी द्वारा जारी आय का दस्तावेज़।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Income certificate' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'आय प्रमाणपत्र' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "bank_passbook",
+    "term": {
+      "en": "Bank passbook",
+      "kn": "ಬ್ಯಾಂಕ್ ಪಾಸ್ ಪುಸ್ತಕ",
+      "hi": "बैंक पासबुक"
+    },
+    "definition": {
+      "en": "A bank record of account details and transactions.",
+      "kn": "ಖಾತೆಯ ವಿವರಗಳು ಮತ್ತು ವಹಿವಾಟಿನ ಬ್ಯಾಂಕ್ ದಾಖಲೆ.",
+      "hi": "खाते के विवरण और लेनदेन का बैंक रिकॉर्ड।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Bank passbook' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಬ್ಯಾಂಕ್ ಪಾಸ್ ಪುಸ್ತಕ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'बैंक पासबुक' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "ifsc",
+    "term": {
+      "en": "IFSC",
+      "kn": "ಐಎಫ್‌ಎಸ್‌ಸಿ",
+      "hi": "आईएफएससी"
+    },
+    "definition": {
+      "en": "A code that identifies a bank branch for certain transfers.",
+      "kn": "ಕೆಲವು ಹಣ ವರ್ಗಾವಣೆಗಳಿಗೆ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಗುರುತಿಸುವ ಸಂಕೇತ.",
+      "hi": "कुछ धन हस्तांतरण के लिए बैंक शाखा की पहचान का कोड।"
+    },
+    "example": {
+      "en": "Before you continue, find 'IFSC' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಐಎಫ್‌ಎಸ್‌ಸಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'आईएफएससी' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "consent",
+    "term": {
+      "en": "Consent",
+      "kn": "ಸಮ್ಮತಿ",
+      "hi": "सहमति"
+    },
+    "definition": {
+      "en": "Your informed permission for a stated use of your data.",
+      "kn": "ನಿಮ್ಮ ದತ್ತಾಂಶದ ನಿರ್ದಿಷ್ಟ ಬಳಕೆಗೆ ತಿಳಿದು ನೀಡುವ ಅನುಮತಿ.",
+      "hi": "आपके डेटा के बताए उपयोग के लिए जानकारी लेकर दी गई अनुमति।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Consent' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಸಮ್ಮತಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'सहमति' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "ocr",
+    "term": {
+      "en": "OCR",
+      "kn": "ಅಕ್ಷರ ಗುರುತಿಸುವಿಕೆ",
+      "hi": "अक्षर पहचान"
+    },
+    "definition": {
+      "en": "Software reading text from images; it can make mistakes.",
+      "kn": "ಚಿತ್ರದಿಂದ ಪಠ್ಯ ಓದುವ ತಂತ್ರಾಂಶ; ತಪ್ಪುಗಳಾಗಬಹುದು.",
+      "hi": "चित्र से पाठ पढ़ने वाला सॉफ्टवेयर; गलतियाँ हो सकती हैं।"
+    },
+    "example": {
+      "en": "Before you continue, find 'OCR' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಅಕ್ಷರ ಗುರುತಿಸುವಿಕೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'अक्षर पहचान' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "confidence",
+    "term": {
+      "en": "Confidence",
+      "kn": "ವಿಶ್ವಾಸ ಮಟ್ಟ",
+      "hi": "विश्वास स्तर"
+    },
+    "definition": {
+      "en": "A signal of uncertainty, not a guarantee of correctness.",
+      "kn": "ಅನಿಶ್ಚಿತತೆಯ ಸೂಚನೆ; ಸರಿಯಾಗಿರುವ ಭರವಸೆ ಅಲ್ಲ.",
+      "hi": "अनिश्चितता का संकेत, सही होने की गारंटी नहीं।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Confidence' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ವಿಶ್ವಾಸ ಮಟ್ಟ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'विश्वास स्तर' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "source",
+    "term": {
+      "en": "Official source",
+      "kn": "ಅಧಿಕೃತ ಮೂಲ",
+      "hi": "आधिकारिक स्रोत"
+    },
+    "definition": {
+      "en": "The authority's page used to check information.",
+      "kn": "ಮಾಹಿತಿ ಪರಿಶೀಲಿಸಲು ಬಳಸುವ ಅಧಿಕೃತ ಸಂಸ್ಥೆಯ ಪುಟ.",
+      "hi": "जानकारी जाँचने के लिए उपयोग किया गया प्राधिकरण का पृष्ठ।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Official source' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಅಧಿಕೃತ ಮೂಲ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'आधिकारिक स्रोत' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "verification",
+    "term": {
+      "en": "Verification",
+      "kn": "ಪರಿಶೀಲನೆ",
+      "hi": "सत्यापन"
+    },
+    "definition": {
+      "en": "Checking information against a trusted record.",
+      "kn": "ವಿಶ್ವಾಸಾರ್ಹ ದಾಖಲೆಯೊಂದಿಗೆ ಮಾಹಿತಿ ಪರಿಶೀಲಿಸುವುದು.",
+      "hi": "भरोसेमंद रिकॉर्ड से जानकारी की जाँच करना।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Verification' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಪರಿಶೀಲನೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'सत्यापन' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "privacy",
+    "term": {
+      "en": "Privacy",
+      "kn": "ಗೌಪ್ಯತೆ",
+      "hi": "गोपनीयता"
+    },
+    "definition": {
+      "en": "Control over how personal information is used.",
+      "kn": "ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯ ಬಳಕೆಯ ಮೇಲೆ ನಿಯಂತ್ರಣ.",
+      "hi": "निजी जानकारी के उपयोग पर नियंत्रण।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Privacy' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಗೌಪ್ಯತೆ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'गोपनीयता' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  },
+  {
+    "id": "checklist",
+    "term": {
+      "en": "Checklist",
+      "kn": "ಪರಿಶೀಲನಾ ಪಟ್ಟಿ",
+      "hi": "जाँच सूची"
+    },
+    "definition": {
+      "en": "A list of things to prepare or check.",
+      "kn": "ಸಿದ್ಧಪಡಿಸಬೇಕಾದ ಅಥವಾ ಪರಿಶೀಲಿಸಬೇಕಾದ ವಿಷಯಗಳ ಪಟ್ಟಿ.",
+      "hi": "तैयार करने या जाँचने वाली चीज़ों की सूची।"
+    },
+    "example": {
+      "en": "Before you continue, find 'Checklist' in your document and check what it means for your task.",
+      "kn": "ಮುಂದುವರಿಯುವ ಮೊದಲು ನಿಮ್ಮ ದಾಖಲೆಯಲ್ಲಿ 'ಪರಿಶೀಲನಾ ಪಟ್ಟಿ' ಹುಡುಕಿ ಮತ್ತು ಅದರ ಅರ್ಥವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "आगे बढ़ने से पहले अपने दस्तावेज़ में 'जाँच सूची' खोजें और उसका अर्थ जाँचें।"
+    },
+    "source_url": "https://eshram.gov.in/faqs",
+    "last_verified": "2026-11-30",
+    "verification_status": "draft_explanation",
+    "needs_native_review": true
+  }
+]

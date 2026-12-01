@@ -1,0 +1,10 @@
+{
+  "name": "Sahaya — Government Services Guide",
+  "short_name": "Sahaya",
+  "description": "Independent welfare, tax and loan guidance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f7",
+  "theme_color": "#164b40",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

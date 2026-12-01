@@ -1,0 +1,35 @@
+{
+  "id": "loan_terms",
+  "version": "1.0.0",
+  "status": "verified",
+  "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+  "last_verified": "2026-11-30",
+  "official_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12663&Mode=",
+  "terms": {
+    "interest_rate": "Price of borrowing, usually shown as an annual percentage.",
+    "emi": "A monthly instalment containing principal and interest.",
+    "tenure": "Number of repayment months.",
+    "processing_fee": "A fee for arranging a loan.",
+    "prepayment_charge": "A possible cost of repaying early; check your agreement.",
+    "effective_cost": "This calculator sums repayments and entered fees; it does not calculate APR.",
+    "apr": "Annual cost of credit including interest and associated charges; ask for the KFS."
+  },
+  "required_documents": [
+    "Lender's Key Facts Statement",
+    "Offer amount, annual rate and tenure",
+    "All processing fees and other charges"
+  ],
+  "steps": [
+    "Read the Key Facts Statement in a language you understand.",
+    "Enter each offer's amount, rate, months and all fees.",
+    "Compare total cost for the same amount; review the repayment schedule.",
+    "Ask the regulated lender about APR, floating rates and early repayment terms.",
+    "Review and proceed directly with the lender; this tool cannot approve a loan."
+  ],
+  "bank_sources": [
+    {
+      "title": "SBI personal loans",
+      "url": "https://sbi.co.in/web/personal-banking/loans/personal-loans"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE — NOT VALID FOR ANY OFFICIAL USE
+ಹೆಸರು: Ravi Sample
+ಸಾಲದ ಮೊತ್ತ: 100000
+ವಾರ್ಷಿಕ ದರ: 12
+ಅವಧಿ ತಿಂಗಳು: 12
+ಪ್ರಕ್ರಿಯಾ ಶುಲ್ಕ: 1000

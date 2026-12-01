@@ -1,0 +1,44 @@
+{
+  "id": "tax_2026-27",
+  "version": "1.0.0",
+  "financial_year": "2026-27",
+  "status": "unverified",
+  "source_url": "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1",
+  "last_verified": "2026-11-30",
+  "official_url": "https://www.incometax.gov.in/iec/foportal/",
+  "verification_note": "Portal accessed; numerical FY2026-27 rules are intentionally TODO, not verified.",
+  "slabs": null,
+  "deductions": null,
+  "rebate": null,
+  "cess": null,
+  "surcharge": null,
+  "regimes": {
+    "new": {
+      "status": "TODO"
+    },
+    "old": {
+      "status": "TODO"
+    }
+  },
+  "deadlines": [
+    {
+      "title": "Return filing / advance tax deadlines",
+      "date": null,
+      "status": "Unverified — check assessment year and current notifications"
+    }
+  ],
+  "required_documents": [
+    "Income records",
+    "Form16 / TDS records if applicable",
+    "AIS and Form26AS for reconciliation",
+    "Deduction evidence if applicable"
+  ],
+  "payment_steps": [
+    "Confirm your financial year, assessment year and applicable rules.",
+    "Reconcile income and tax credits on the official portal.",
+    "Review any tax due with a qualified professional if uncertain.",
+    "Use the official e-Pay Tax flow; check challan details before paying.",
+    "Keep the receipt. This assistant does not handle payments."
+  ],
+  "questionnaire_note": "Income alone cannot decide tax or filing duties. Regime, residency, income sources and other conditions matter."
+}

@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-01T01:54:16.455Z",
+  "shell_available_offline": true,
+  "api_and_personal_data_cached": false,
+  "cached_paths": [
+    "/",
+    "/icon.svg",
+    "/manifest.webmanifest",
+    "/assets/index-DRRVBVWZ.js",
+    "/assets/index-D4qeDnDu.css"
+  ],
+  "note": "Production preview test. Offline personal workflows require reconnecting; only the public app shell is available offline."
+}

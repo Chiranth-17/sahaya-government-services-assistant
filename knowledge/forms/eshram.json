@@ -1,0 +1,15 @@
+{
+  "id": "eshram_preparation_form",
+  "version": "1.0.0",
+  "status": "sample_not_official_form",
+  "source_url": "https://eshram.gov.in/faqs",
+  "last_verified": "2026-11-30",
+  "needs_native_review": true,
+  "note": "Preparation template only. Full identifiers belong on the official portal. Only explicitly confirmed extracted fields may prefill this template.",
+  "fields": [
+    {"name":"name","type":"text","validation":{"minLength":1,"maxLength":100},"help":{"en":"Check the spelling against your document.","kn":"ದಾಖಲೆಯಂತೆ ಹೆಸರಿನ ಅಕ್ಷರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.","hi":"दस्तावेज़ के अनुसार नाम की वर्तनी जाँचें।"}},
+    {"name":"age","type":"integer","validation":{"minimum":0,"maximum":120},"help":{"en":"Check your age. Upper-age rules need official confirmation.","kn":"ವಯಸ್ಸು ಪರಿಶೀಲಿಸಿ. ಗರಿಷ್ಠ ವಯಸ್ಸಿನ ನಿಯಮವನ್ನು ಅಧಿಕೃತವಾಗಿ ಖಚಿತಪಡಿಸಿ.","hi":"अपनी आयु जाँचें। अधिकतम आयु का नियम आधिकारिक रूप से जाँचें।"}},
+    {"name":"occupation","type":"text","validation":{"minLength":1,"maxLength":100},"help":{"en":"Describe the work you do.","kn":"ನೀವು ಮಾಡುವ ಕೆಲಸವನ್ನು ವಿವರಿಸಿ.","hi":"आप जो काम करते हैं उसका विवरण दें।"}},
+    {"name":"state","type":"text","validation":{"minLength":1,"maxLength":100},"help":{"en":"Check the state in your address.","kn":"ವಿಳಾಸದಲ್ಲಿರುವ ರಾಜ್ಯವನ್ನು ಪರಿಶೀಲಿಸಿ.","hi":"अपने पते में राज्य जाँचें।"}}
+  ]
+}

@@ -1,0 +1,31 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      SAHAYA_DATABASE_URL: sqlite:////app/backend/runtime/sahaya.db
+      SAHAYA_CORS_ORIGINS: '["http://localhost:8080","http://127.0.0.1:8080","http://localhost:5178","http://127.0.0.1:5178"]'
+      SAHAYA_ENCRYPTION_KEY: ${SAHAYA_ENCRYPTION_KEY:-}
+    volumes:
+      - sahaya-data:/app/backend/runtime
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+    restart: unless-stopped
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  sahaya-data:

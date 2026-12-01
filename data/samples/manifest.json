@@ -1,0 +1,247 @@
+[
+  {
+    "file": "id_proof_en_1.txt",
+    "truth": "id_proof_en_1.truth.json",
+    "document_type": "id_proof",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "id_proof_en_2.txt",
+    "truth": "id_proof_en_2.truth.json",
+    "document_type": "id_proof",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "income_certificate_en_1.txt",
+    "truth": "income_certificate_en_1.truth.json",
+    "document_type": "income_certificate",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "income_certificate_en_2.txt",
+    "truth": "income_certificate_en_2.truth.json",
+    "document_type": "income_certificate",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "bank_passbook_en_1.txt",
+    "truth": "bank_passbook_en_1.truth.json",
+    "document_type": "bank_passbook",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "bank_passbook_en_2.txt",
+    "truth": "bank_passbook_en_2.truth.json",
+    "document_type": "bank_passbook",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "salary_slip_en_1.txt",
+    "truth": "salary_slip_en_1.truth.json",
+    "document_type": "salary_slip",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "salary_slip_en_2.txt",
+    "truth": "salary_slip_en_2.truth.json",
+    "document_type": "salary_slip",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "loan_offer_en_1.txt",
+    "truth": "loan_offer_en_1.truth.json",
+    "document_type": "loan_offer",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "loan_offer_en_2.txt",
+    "truth": "loan_offer_en_2.truth.json",
+    "document_type": "loan_offer",
+    "language": "en",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "id_proof_kn_1.txt",
+    "truth": "id_proof_kn_1.truth.json",
+    "document_type": "id_proof",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "id_proof_kn_2.txt",
+    "truth": "id_proof_kn_2.truth.json",
+    "document_type": "id_proof",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "income_certificate_kn_1.txt",
+    "truth": "income_certificate_kn_1.truth.json",
+    "document_type": "income_certificate",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "income_certificate_kn_2.txt",
+    "truth": "income_certificate_kn_2.truth.json",
+    "document_type": "income_certificate",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "bank_passbook_kn_1.txt",
+    "truth": "bank_passbook_kn_1.truth.json",
+    "document_type": "bank_passbook",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "bank_passbook_kn_2.txt",
+    "truth": "bank_passbook_kn_2.truth.json",
+    "document_type": "bank_passbook",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "salary_slip_kn_1.txt",
+    "truth": "salary_slip_kn_1.truth.json",
+    "document_type": "salary_slip",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "salary_slip_kn_2.txt",
+    "truth": "salary_slip_kn_2.truth.json",
+    "document_type": "salary_slip",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "loan_offer_kn_1.txt",
+    "truth": "loan_offer_kn_1.truth.json",
+    "document_type": "loan_offer",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "loan_offer_kn_2.txt",
+    "truth": "loan_offer_kn_2.truth.json",
+    "document_type": "loan_offer",
+    "language": "kn",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "id_proof_hi_1.txt",
+    "truth": "id_proof_hi_1.truth.json",
+    "document_type": "id_proof",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "id_proof_hi_2.txt",
+    "truth": "id_proof_hi_2.truth.json",
+    "document_type": "id_proof",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "income_certificate_hi_1.txt",
+    "truth": "income_certificate_hi_1.truth.json",
+    "document_type": "income_certificate",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "income_certificate_hi_2.txt",
+    "truth": "income_certificate_hi_2.truth.json",
+    "document_type": "income_certificate",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "bank_passbook_hi_1.txt",
+    "truth": "bank_passbook_hi_1.truth.json",
+    "document_type": "bank_passbook",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "bank_passbook_hi_2.txt",
+    "truth": "bank_passbook_hi_2.truth.json",
+    "document_type": "bank_passbook",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "salary_slip_hi_1.txt",
+    "truth": "salary_slip_hi_1.truth.json",
+    "document_type": "salary_slip",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "salary_slip_hi_2.txt",
+    "truth": "salary_slip_hi_2.truth.json",
+    "document_type": "salary_slip",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "loan_offer_hi_1.txt",
+    "truth": "loan_offer_hi_1.truth.json",
+    "document_type": "loan_offer",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "loan_offer_hi_2.txt",
+    "truth": "loan_offer_hi_2.truth.json",
+    "document_type": "loan_offer",
+    "language": "hi",
+    "pipeline": "text_parser"
+  },
+  {
+    "file": "id_proof_en.png",
+    "truth": "id_proof_en.image-truth.json",
+    "document_type": "id_proof",
+    "language": "en",
+    "pipeline": "tesseract"
+  },
+  {
+    "file": "income_certificate_en.png",
+    "truth": "income_certificate_en.image-truth.json",
+    "document_type": "income_certificate",
+    "language": "en",
+    "pipeline": "tesseract"
+  },
+  {
+    "file": "bank_passbook_en.png",
+    "truth": "bank_passbook_en.image-truth.json",
+    "document_type": "bank_passbook",
+    "language": "en",
+    "pipeline": "tesseract"
+  },
+  {
+    "file": "salary_slip_en.png",
+    "truth": "salary_slip_en.image-truth.json",
+    "document_type": "salary_slip",
+    "language": "en",
+    "pipeline": "tesseract"
+  },
+  {
+    "file": "loan_offer_en.png",
+    "truth": "loan_offer_en.image-truth.json",
+    "document_type": "loan_offer",
+    "language": "en",
+    "pipeline": "tesseract"
+  }
+]

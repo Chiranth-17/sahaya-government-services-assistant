@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE — NOT VALID FOR ANY OFFICIAL USE
+Name: Ravi Sample
+Loan amount: 100000
+Annual rate: 12
+Tenure months: 12
+Processing fee: 1000

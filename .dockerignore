@@ -1,0 +1,17 @@
+.venv
+.git
+**/__pycache__
+.pytest_cache
+.ruff_cache
+htmlcov
+backend/runtime
+frontend/node_modules
+frontend/dist
+frontend/test-results
+frontend/playwright-report
+.env
+data/survey/source_responses.xlsx
+data/survey/source_charts.docx
+tmp
+output
+*.log

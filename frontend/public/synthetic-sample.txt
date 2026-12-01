@@ -1,0 +1,9 @@
+SYNTHETIC SAMPLE — NOT VALID FOR ANY OFFICIAL PURPOSE
+Document type: income_certificate
+Name: Ravi Demo
+Age: 32
+Occupation: Delivery partner
+Annual Income: 240000
+State: Karnataka
+Pincode: 560001
+Date: 2026-11-30

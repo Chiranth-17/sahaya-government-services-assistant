@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "source_url",
+    "last_verified"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "last_verified": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "term"
+        ]
+      },
+      "then": {
+        "required": [
+          "definition",
+          "example",
+          "needs_native_review"
+        ],
+        "properties": {
+          "term": {
+            "type": "object",
+            "required": [
+              "en",
+              "kn",
+              "hi"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kn": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hi": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "definition": {
+            "type": "object",
+            "required": [
+              "en",
+              "kn",
+              "hi"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kn": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hi": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "example": {
+            "type": "object",
+            "required": [
+              "en",
+              "kn",
+              "hi"
+            ],
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kn": {
+                "type": "string",
+                "minLength": 1
+              },
+              "hi": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
